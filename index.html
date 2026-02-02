@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT Ajinomoto Indonesia - Warehouse Topology</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo-container">
+            <!-- Representing Ajinomoto Logo with Text/Color for now -->
+            <div class="logo-text"><span class="aji-red">AJINOMOTO</span></div>
+        </div>
+        <h1>Operational Warehouse Topology</h1>
+    </header>
+
+    <div class="controls">
+        <button id="start-btn" class="btn-primary">
+            <span class="icon">▶</span> Start Simulation
+        </button>
+        <button id="reset-btn" class="btn-secondary">
+            <span class="icon">↺</span> Reset
+        </button>
+    </div>
+
+    <div id="canvas-container">
+        <svg id="connections-layer"></svg>
+        <div id="nodes-layer"></div>
+    </div>
+    
+    <div id="info-panel" class="hidden">
+        <h3 id="info-title">Node Details</h3>
+        <p id="info-desc">Select a node to view details.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
